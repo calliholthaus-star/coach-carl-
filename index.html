@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Coach Carl</title>
+<meta name="theme-color" content="#14121f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Coach Carl">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><b>coach<mark>carl</mark></b></header>
+<main id="app"></main>
+<div id="timer" role="status" hidden></div>
+<nav>
+<button data-act="go" data-v="week">Woche</button>
+<button data-act="go" data-v="train">Training</button>
+<button data-act="go" data-v="progress">Erfolge</button>
+<button data-act="go" data-v="profile">Profil</button>
+<button data-act="go" data-v="settings">Regeln</button>
+</nav>
+<script src="rules.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
